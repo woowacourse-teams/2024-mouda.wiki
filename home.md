@@ -18,7 +18,7 @@
 
 ## 팀 문화 & 그라운드 룰
 
-![Untitled](https://github.com/woowacourse-teams/2024-mouda/assets/67851124/e82aac21-a9a0-4d3b-8ecf-9d54930d39e4)
+![Untitled](https://github.com/woowacourse-teams/2024-mouda/assets/67851124/e82aac21-a9a0-4d3b-8ecf-9d54930d39e4){: width="50%" height="50%"}
 
 ## 사용자 시나리오 및 기능 명세
 
