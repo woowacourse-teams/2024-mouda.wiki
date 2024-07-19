@@ -31,7 +31,7 @@ git checkout -b # {이슈종류}/#{이슈번호}
 
 ### (option) 브랜치 최신화
 
-혹시 다른 사람이 develop-backend 에 작업을 머지시키면 하던 작업 커밋하고 최신화 해요!
+혹시 다른 사람이 develop-backend/develop-frontend 에 작업을 머지시키면 하던 작업 커밋하고 최신화 해요!
 
 ```bash
 # 작업반영
