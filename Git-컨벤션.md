@@ -55,7 +55,7 @@
 </li>
 </ul>
 <h3>(2) 브랜치 생성</h3>
-<p><a href="">Git 브랜치 작업 과정</a></p>
+<p><a href="https://github.com/woowacourse-teams/2024-mouda/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%9E%91%EC%97%85-%EA%B3%BC%EC%A0%95">Git 브랜치 작업 과정</a></p>
 <ul>
 <li>
 <p>브랜치명</p>
