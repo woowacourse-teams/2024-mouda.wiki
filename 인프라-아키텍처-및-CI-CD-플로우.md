@@ -1,6 +1,7 @@
 ## Production 서버 인프라 구조
 
-<img src = "https://github.com/user-attachments/assets/c46b7864-5b22-45e9-a3aa-7a4d3eae3ac2" width="1000">
+
+<img src = "https://github.com/user-attachments/assets/4ff96e8e-afba-422b-aa95-9bb72a58616a" width="1000">
 
 ## Develop 서버 인프라 구조
 
